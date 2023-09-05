@@ -1,0 +1,2 @@
+# Lofi schets
+De ontwerpfase is begonnen met een LoFi schets, hierbij heb ik eerst inspiratie opgedaan op onder andere Pinterest. Vervolgens ben ik aan de slag gegaan met het maken van de LoFi schets. 
