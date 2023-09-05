@@ -6,6 +6,9 @@ Ik heb binnen een project board een todo list gemaakt van alle taken die ik moet
 # Inventarisatie bestaande informatie
 Ik heb mijn vorige versie van het visitekaartje bekeken en besloten om een compleet nieuw design te maken voor deze versie. 
 
+# Onderzoek
+Voordat ik verder ga met de ontwerpfase doe ik onderzoek naar Prismic.io en SvelteKit. Ik heb hierbij de documentatie van Prismic bekeken en ik heb een YouTube guide gevolgd. Deze was al iets verouderd, maar nog steeds wel in grote lijnen relevant. 
+
 # DOD
 Het project is klaar als de volgende punten behandeld zijn: 
 - Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
