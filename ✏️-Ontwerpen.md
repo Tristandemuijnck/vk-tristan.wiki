@@ -22,3 +22,11 @@ Ten slotte ben ik aan de gang gegaan met het maken van HiFi schetsen voor het vi
 <img src="https://github.com/Tristandemuijnck/vk-tristan/assets/43402897/cc0a57cc-4d0d-42d0-902a-4f0485fdcaaa" height=500>
 
 <img src="https://github.com/Tristandemuijnck/vk-tristan/assets/43402897/bbbd6630-c920-4b2a-b865-1531931f4ab8" height=500>
+
+# Datamodel
+Het datamodel van het visitekaartje bestaat uit 2 slices, cardFront & cardBack. 
+
+<img src="https://github.com/Tristandemuijnck/vk-tristan/assets/43402897/983f4a9d-cc78-4894-a43b-78013916dbd0" width=400>
+
+- CardFront bestaat uit firstName en lastName.
+- CardBack bestaat uit een img, denk aan een profielfoto, en een aantal bio lines voor persoonlijke info. 
